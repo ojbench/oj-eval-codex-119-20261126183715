@@ -37,3 +37,12 @@ release order, repeated spill replacement, empty inputs, allocator reuse,
 The test harness uses C++17 aggregate initialization; the submitted header
 itself uses C++11 features. The submission client was repaired by adding the
 missing `submit_code` method used by its existing command-line interface.
+
+## Judge result
+
+- Submission: 879613 (ACMOJ problem 2559, language `cpp`).
+- Submitted implementation commit: `fe424710f26e716d823d52224528d3e3868db048`.
+- Result: Accepted, 100/100; all eight test points passed.
+- Attempts used: 1 of 5.
+- Maximum single-test runtime: 85 ms; peak memory: 8,323,072 bytes.
+- No repository modifications or pushes occurred while judging was in progress.
